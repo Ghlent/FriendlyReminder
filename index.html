@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0078D7">
+  <title>My GitHub PWA</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <h1>Hello, PWA!</h1>
+  <p>This app can be installed on your device.</p>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+</body>
+</html>
